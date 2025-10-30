@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "dbt-cli-mcp"
+name = "iflow-mcp_dbt-cli-mcp"
 version = "0.1.0"
 description = "A Model Context Protocol server for dbt CLI"
 readme = "README.md"

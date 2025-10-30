@@ -52,4 +52,27 @@ uv.lock
 logs/dbt.log
 
 
-.roo*
+.roo*level.log
+serverConfig.json
+*.pyc
+*.pyo
+*.pyd
+MANIFEST
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.eslintcache
+.node_repl_history
+*.tgz
+*.tar.gz
+.cache/
+.parcel-cache/
+.next/
+out/
+.nuxt/
+.vuepress/dist
+.serverless/
+.fusebox/
+.dynamodb/
